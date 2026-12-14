@@ -29,7 +29,6 @@ RDEPEND="
 	media-libs/libsdl2
 	media-libs/libsndfile
 	media-libs/portaudio
-	media-libs/rtmidi
 	sci-libs/fftw
 	virtual/zlib:=
 	x11-themes/hicolor-icon-theme
@@ -58,7 +57,7 @@ src_configure() {
 		-DSYSTEM_FMT=ON
 		-DSYSTEM_LIBSNDFILE=ON
 		-DSYSTEM_PORTAUDIO=ON
-		-DSYSTEM_RTMIDI=ON
+		-DSYSTEM_RTMIDI=OFF
 		-DSYSTEM_SDL2=ON
 		-DSYSTEM_ZLIB=ON
 		-DWITH_DEMOS=ON
